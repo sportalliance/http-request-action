@@ -21,6 +21,8 @@ jobs:
 
 ## Versioning
 
+See the [changelog](CHANGELOG.md) for security fixes in the Sport Alliance fork.
+
 `master` branch is deprecated. Please use `main` or `v1` to get the latest version of this action. It is recommended to use a fixed version.
 
 ## Request Configuration
